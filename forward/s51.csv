@@ -92,3 +92,42 @@ logged_on,episode,rank,castaway,win_prob,alive,model_sha256
 2026-10-24,5,14,Carter,0.0077,16,9fd9a1daf5ff
 2026-10-24,5,15,Devin,0.0077,16,9fd9a1daf5ff
 2026-10-24,5,16,Cristian,0.0029,16,9fd9a1daf5ff
+2026-11-14,6,1,Maggie,0.132,14,9fd9a1daf5ff
+2026-11-14,6,2,Brady,0.1195,14,9fd9a1daf5ff
+2026-11-14,6,3,Kristin,0.1189,14,9fd9a1daf5ff
+2026-11-14,6,4,Kilby,0.1137,14,9fd9a1daf5ff
+2026-11-14,6,5,Sharonda,0.1083,14,9fd9a1daf5ff
+2026-11-14,6,6,Lewis,0.0964,14,9fd9a1daf5ff
+2026-11-14,6,7,Jelly,0.0907,14,9fd9a1daf5ff
+2026-11-14,6,8,Ori,0.0793,14,9fd9a1daf5ff
+2026-11-14,6,9,Eric,0.0694,14,9fd9a1daf5ff
+2026-11-14,6,10,Mike,0.0434,14,9fd9a1daf5ff
+2026-11-14,6,11,Thien An,0.0099,14,9fd9a1daf5ff
+2026-11-14,6,12,Devin,0.0077,14,9fd9a1daf5ff
+2026-11-14,6,13,Carter,0.0075,14,9fd9a1daf5ff
+2026-11-14,6,14,Cristian,0.0033,14,9fd9a1daf5ff
+2026-11-14,7,1,Kristin,0.1492,13,9fd9a1daf5ff
+2026-11-14,7,2,Sharonda,0.1486,13,9fd9a1daf5ff
+2026-11-14,7,3,Maggie,0.1472,13,9fd9a1daf5ff
+2026-11-14,7,4,Kilby,0.1293,13,9fd9a1daf5ff
+2026-11-14,7,5,Lewis,0.1073,13,9fd9a1daf5ff
+2026-11-14,7,6,Jelly,0.1071,13,9fd9a1daf5ff
+2026-11-14,7,7,Brady,0.0655,13,9fd9a1daf5ff
+2026-11-14,7,8,Eric,0.0595,13,9fd9a1daf5ff
+2026-11-14,7,9,Mike,0.0523,13,9fd9a1daf5ff
+2026-11-14,7,10,Thien An,0.0107,13,9fd9a1daf5ff
+2026-11-14,7,11,Devin,0.01,13,9fd9a1daf5ff
+2026-11-14,7,12,Carter,0.0094,13,9fd9a1daf5ff
+2026-11-14,7,13,Cristian,0.0041,13,9fd9a1daf5ff
+2026-11-14,8,1,Sharonda,0.1774,12,9fd9a1daf5ff
+2026-11-14,8,2,Maggie,0.163,12,9fd9a1daf5ff
+2026-11-14,8,3,Kristin,0.1535,12,9fd9a1daf5ff
+2026-11-14,8,4,Kilby,0.1336,12,9fd9a1daf5ff
+2026-11-14,8,5,Lewis,0.117,12,9fd9a1daf5ff
+2026-11-14,8,6,Eric,0.0877,12,9fd9a1daf5ff
+2026-11-14,8,7,Jelly,0.0743,12,9fd9a1daf5ff
+2026-11-14,8,8,Mike,0.0604,12,9fd9a1daf5ff
+2026-11-14,8,9,Thien An,0.0118,12,9fd9a1daf5ff
+2026-11-14,8,10,Carter,0.0097,12,9fd9a1daf5ff
+2026-11-14,8,11,Devin,0.0064,12,9fd9a1daf5ff
+2026-11-14,8,12,Cristian,0.0053,12,9fd9a1daf5ff
